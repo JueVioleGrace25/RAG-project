@@ -1,0 +1,2 @@
+Material didáctico original basado en RFC 2131 (https://www.rfc-editor.org/rfc/rfc2131).
+DHCP permite asignar automáticamente direcciones IP y proporcionar parámetros de configuración de red a los hosts. Puede suministrar información de servidores DNS mediante opciones de configuración. Así, un host puede obtener configuración de red y posteriormente consultar DNS para resolver nombres.

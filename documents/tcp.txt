@@ -1,0 +1,2 @@
+Material didáctico original basado en RFC 9293 (https://www.rfc-editor.org/rfc/rfc9293).
+TCP proporciona un flujo de bytes confiable y ordenado entre aplicaciones. Utiliza números de secuencia, confirmaciones y retransmisiones para recuperar datos perdidos. Para establecer una conexión, normalmente se realiza un intercambio de tres pasos: SYN, SYN-ACK y ACK. TCP incorpora mecanismos de control de flujo.

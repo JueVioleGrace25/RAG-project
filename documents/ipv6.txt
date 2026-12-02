@@ -1,0 +1,2 @@
+Material didáctico original basado en RFC 8200 (https://www.rfc-editor.org/rfc/rfc8200).
+IPv6 utiliza direcciones de 128 bits. Su encabezado base tiene un tamaño fijo de 40 bytes y puede estar seguido de encabezados de extensión.

@@ -1,0 +1,2 @@
+Material didáctico original basado en RFC 768 (https://www.rfc-editor.org/rfc/rfc768).
+UDP proporciona transporte de datagramas con un mecanismo mínimo. No garantiza entrega, orden ni protección contra duplicados. A diferencia de TCP, no requiere establecer una conexión antes de transmitir datagramas.
